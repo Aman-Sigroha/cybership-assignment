@@ -1,0 +1,26 @@
+{
+  "name": "cubership-carrier-integration",
+  "version": "1.0.0",
+  "description": "UPS Carrier Integration Service — rate shopping with extensible carrier adapter",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node --esm src/index.ts",
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "keywords": ["carrier", "ups", "shipping", "rates"],
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.7",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "dotenv": "^16.4.5",
+    "nock": "^13.5.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.4"
+  }
+}
